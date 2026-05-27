@@ -1,0 +1,7 @@
+請在D槽或是桌面開啟一個新的專案
+
+把APP.PY 的內容複製到新的專案中
+
+pip install Flask==3.0.2 && pip install pymysql==1.1.0 && pip install cryptography
+
+pip install Flask==3.0.2 pymysql==1.1.0 cryptography
